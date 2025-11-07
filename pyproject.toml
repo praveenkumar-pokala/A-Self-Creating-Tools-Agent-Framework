@@ -1,0 +1,17 @@
+[project]
+name = "self-creating-tools-agent"
+version = "0.1.0"
+description = "Experimental agent that can create its own tools at runtime."
+requires-python = ">=3.9"
+dependencies = [
+    "openai>=1.30.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "ipykernel",
+    "jupyter",
+]
